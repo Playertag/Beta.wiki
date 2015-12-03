@@ -1,0 +1,21 @@
+# Welcome to the Playertag wiki!
+
+## Launch Implement:
+
+### Pages list:
+* Welcome Page.(Login + Sing-Up)
+* Sing-Up Page.
+* User Profile Page - Single Page.
+* Edit Profile Page.
+* Game Profile Page - Single Page.(Only developer add games,users can request)
+* Team Profile Page - Single Page.
+* Settings Page.
+* Activity Log.
+
+## Ideas:
+
+* Team/User Search.
+* Multiple Layouts for Profile.(For buy maybe).
+
+
+
