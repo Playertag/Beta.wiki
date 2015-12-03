@@ -6,9 +6,9 @@
 * Welcome Page.(Login + Sing-Up)
 * Sing-Up Page.
 * User Profile Page - Single Page.
--Playertag User
--Coutner-Strike User
--League of Legends User
+1. -Playertag User
+1. -Coutner-Strike User
+1. -League of Legends User
 * Edit Profile Page.
 * Game Profile Page - Single Page.(Only developer add games,users can request)
 * Team Profile Page - Single Page.
