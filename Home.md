@@ -6,9 +6,15 @@
 * Welcome Page.(Login + Sing-Up)
 * Sing-Up Page.
 * User Profile Page - Single Page.
-1. -Playertag User
-2. -Coutner-Strike User
-3. -League of Legends User
+1. -Playertag User.
+2. -Counter-Strike User Style.
+3. -League of Legends User Style.
+4. -Dota2 User Style.
+5. -HearthStone User Style.
+6. -Starcraft 2 User Style.
+7. -Twitch User Style.
+8. -Buttons: Follow,Unfollow.
+9. -Bars:Games-Bar. 
 * Edit Profile Page.
 * Game Profile Page - Single Page.(Only developer add games,users can request)
 * Team Profile Page - Single Page.
