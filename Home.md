@@ -6,7 +6,7 @@
 * Welcome Page.(Login + Sing-Up)
 * Sing-Up Page.
 * User Profile Page - Single Page.
-1. -Playertag User.
+1. -Playertag User:About Me,Free Description Boxes,Location,Age,Main Game,Position Based on Main Game,Team.
 2. -Counter-Strike User Style.
 3. -League of Legends User Style.
 4. -Dota2 User Style.
